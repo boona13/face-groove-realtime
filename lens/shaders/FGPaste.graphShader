@@ -1,0 +1,1724 @@
+SchemaVersion: 1
+Nodes:
+  ChildNodes:
+    Node0:
+      DependencyIndex: 0
+      LevelID: 1
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        DepthMap:
+          Variable: false
+        ExtraOutputs:
+          Variable: false
+        Group:
+          String: ""
+        PixelSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        ScriptName:
+          String: t0
+        SortIndex:
+          Variable: 0
+        Texture:
+          ClassType2: TEXTURE_OBJECT_2D
+          IOType: 1
+        TextureSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        Title:
+          String: t0
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 0
+      TemplateID: nodes_inputs_parameters_texture2d_object
+      TemplateVersionMinor: 1
+      Title1: Texture 2D Object Parameter
+      Title2: t0
+    Node1:
+      DependencyIndex: 1
+      LevelID: 2
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        DepthMap:
+          Variable: false
+        ExtraOutputs:
+          Variable: false
+        Group:
+          String: ""
+        PixelSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        ScriptName:
+          String: t1
+        SortIndex:
+          Variable: 1
+        Texture:
+          ClassType2: TEXTURE_OBJECT_2D
+          IOType: 1
+        TextureSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        Title:
+          String: t1
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 110
+      TemplateID: nodes_inputs_parameters_texture2d_object
+      TemplateVersionMinor: 1
+      Title1: Texture 2D Object Parameter
+      Title2: t1
+    Node2:
+      DependencyIndex: 2
+      LevelID: 3
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        DepthMap:
+          Variable: false
+        ExtraOutputs:
+          Variable: false
+        Group:
+          String: ""
+        PixelSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        ScriptName:
+          String: t2
+        SortIndex:
+          Variable: 2
+        Texture:
+          ClassType2: TEXTURE_OBJECT_2D
+          IOType: 1
+        TextureSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        Title:
+          String: t2
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 220
+      TemplateID: nodes_inputs_parameters_texture2d_object
+      TemplateVersionMinor: 1
+      Title1: Texture 2D Object Parameter
+      Title2: t2
+    Node3:
+      DependencyIndex: 3
+      LevelID: 4
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        DepthMap:
+          Variable: false
+        ExtraOutputs:
+          Variable: false
+        Group:
+          String: ""
+        PixelSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        ScriptName:
+          String: t3
+        SortIndex:
+          Variable: 3
+        Texture:
+          ClassType2: TEXTURE_OBJECT_2D
+          IOType: 1
+        TextureSize:
+          IOType: 1
+          Variable: [0.0, 0.0]
+        Title:
+          String: t3
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 330
+      TemplateID: nodes_inputs_parameters_texture2d_object
+      TemplateVersionMinor: 1
+      Title1: Texture 2D Object Parameter
+      Title2: t3
+    Node4:
+      DependencyIndex: 4
+      LevelID: 5
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p0
+        SortIndex:
+          Variable: 4
+        Step:
+          Variable: 0.01
+        Title:
+          String: p0
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 440
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p0
+    Node5:
+      DependencyIndex: 5
+      LevelID: 6
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p1
+        SortIndex:
+          Variable: 5
+        Step:
+          Variable: 0.01
+        Title:
+          String: p1
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 550
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p1
+    Node6:
+      DependencyIndex: 6
+      LevelID: 7
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p2
+        SortIndex:
+          Variable: 6
+        Step:
+          Variable: 0.01
+        Title:
+          String: p2
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 660
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p2
+    Node7:
+      DependencyIndex: 7
+      LevelID: 8
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p3
+        SortIndex:
+          Variable: 7
+        Step:
+          Variable: 0.01
+        Title:
+          String: p3
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 770
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p3
+    Node8:
+      DependencyIndex: 8
+      LevelID: 9
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p4
+        SortIndex:
+          Variable: 8
+        Step:
+          Variable: 0.01
+        Title:
+          String: p4
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 880
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p4
+    Node9:
+      DependencyIndex: 9
+      LevelID: 10
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p5
+        SortIndex:
+          Variable: 9
+        Step:
+          Variable: 0.01
+        Title:
+          String: p5
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 990
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p5
+    Node10:
+      DependencyIndex: 10
+      LevelID: 11
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p6
+        SortIndex:
+          Variable: 10
+        Step:
+          Variable: 0.01
+        Title:
+          String: p6
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 1100
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p6
+    Node11:
+      DependencyIndex: 11
+      LevelID: 12
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p7
+        SortIndex:
+          Variable: 11
+        Step:
+          Variable: 0.01
+        Title:
+          String: p7
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 1210
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p7
+    Node12:
+      DependencyIndex: 12
+      LevelID: 13
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p8
+        SortIndex:
+          Variable: 12
+        Step:
+          Variable: 0.01
+        Title:
+          String: p8
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 1320
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p8
+    Node13:
+      DependencyIndex: 13
+      LevelID: 14
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p9
+        SortIndex:
+          Variable: 13
+        Step:
+          Variable: 0.01
+        Title:
+          String: p9
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 1430
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p9
+    Node14:
+      DependencyIndex: 14
+      LevelID: 15
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p10
+        SortIndex:
+          Variable: 14
+        Step:
+          Variable: 0.01
+        Title:
+          String: p10
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 1540
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p10
+    Node15:
+      DependencyIndex: 15
+      LevelID: 16
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p11
+        SortIndex:
+          Variable: 15
+        Step:
+          Variable: 0.01
+        Title:
+          String: p11
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 1650
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p11
+    Node16:
+      DependencyIndex: 16
+      LevelID: 17
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p12
+        SortIndex:
+          Variable: 16
+        Step:
+          Variable: 0.01
+        Title:
+          String: p12
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 1760
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p12
+    Node17:
+      DependencyIndex: 17
+      LevelID: 18
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p13
+        SortIndex:
+          Variable: 17
+        Step:
+          Variable: 0.01
+        Title:
+          String: p13
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 1870
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p13
+    Node18:
+      DependencyIndex: 18
+      LevelID: 19
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p14
+        SortIndex:
+          Variable: 18
+        Step:
+          Variable: 0.01
+        Title:
+          String: p14
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 1980
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p14
+    Node19:
+      DependencyIndex: 19
+      LevelID: 20
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p15
+        SortIndex:
+          Variable: 19
+        Step:
+          Variable: 0.01
+        Title:
+          String: p15
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 2090
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p15
+    Node20:
+      DependencyIndex: 20
+      LevelID: 21
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p16
+        SortIndex:
+          Variable: 20
+        Step:
+          Variable: 0.01
+        Title:
+          String: p16
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 2200
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p16
+    Node21:
+      DependencyIndex: 21
+      LevelID: 22
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p17
+        SortIndex:
+          Variable: 21
+        Step:
+          Variable: 0.01
+        Title:
+          String: p17
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 2310
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p17
+    Node22:
+      DependencyIndex: 22
+      LevelID: 23
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p18
+        SortIndex:
+          Variable: 22
+        Step:
+          Variable: 0.01
+        Title:
+          String: p18
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 2420
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p18
+    Node23:
+      DependencyIndex: 23
+      LevelID: 24
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p19
+        SortIndex:
+          Variable: 23
+        Step:
+          Variable: 0.01
+        Title:
+          String: p19
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 2530
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p19
+    Node24:
+      DependencyIndex: 24
+      LevelID: 25
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p20
+        SortIndex:
+          Variable: 24
+        Step:
+          Variable: 0.01
+        Title:
+          String: p20
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 2640
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p20
+    Node25:
+      DependencyIndex: 25
+      LevelID: 26
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p21
+        SortIndex:
+          Variable: 25
+        Step:
+          Variable: 0.01
+        Title:
+          String: p21
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 2750
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p21
+    Node26:
+      DependencyIndex: 26
+      LevelID: 27
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p22
+        SortIndex:
+          Variable: 26
+        Step:
+          Variable: 0.01
+        Title:
+          String: p22
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 2860
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p22
+    Node27:
+      DependencyIndex: 27
+      LevelID: 28
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p23
+        SortIndex:
+          Variable: 27
+        Step:
+          Variable: 0.01
+        Title:
+          String: p23
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 2970
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p23
+    Node28:
+      DependencyIndex: 28
+      LevelID: 29
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p24
+        SortIndex:
+          Variable: 28
+        Step:
+          Variable: 0.01
+        Title:
+          String: p24
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 3080
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p24
+    Node29:
+      DependencyIndex: 29
+      LevelID: 30
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p25
+        SortIndex:
+          Variable: 29
+        Step:
+          Variable: 0.01
+        Title:
+          String: p25
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 3190
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p25
+    Node30:
+      DependencyIndex: 30
+      LevelID: 31
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p26
+        SortIndex:
+          Variable: 30
+        Step:
+          Variable: 0.01
+        Title:
+          String: p26
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 3300
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p26
+    Node31:
+      DependencyIndex: 31
+      LevelID: 32
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p27
+        SortIndex:
+          Variable: 31
+        Step:
+          Variable: 0.01
+        Title:
+          String: p27
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 3410
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p27
+    Node32:
+      DependencyIndex: 32
+      LevelID: 33
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p28
+        SortIndex:
+          Variable: 32
+        Step:
+          Variable: 0.01
+        Title:
+          String: p28
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 3520
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p28
+    Node33:
+      DependencyIndex: 33
+      LevelID: 34
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Channels:
+          ItemIndex: 1
+          ItemList: "xyzw : rgba : xyz : rgb : xy : x"
+        Default:
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        EnableMax:
+          Variable: false
+        EnableMin:
+          Variable: false
+        Group:
+          String: ""
+        Max:
+          Variable: 1.0
+        Min:
+          Variable: 0.0
+        Output:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ScriptName:
+          String: p29
+        SortIndex:
+          Variable: 33
+        Step:
+          Variable: 0.01
+        Title:
+          String: p29
+        Tooltip:
+          String: ""
+      PositionX: -520
+      PositionY: 3630
+      TemplateID: nodes_inputs_parameters_float
+      Title1: Float Parameter
+      Title2: p29
+    Node34:
+      DependencyIndex: 34
+      LevelID: 35
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Code:
+          ClassType1: TEXT
+          String: |-
+            input_texture_2d t0;
+            input_texture_2d t1;
+            input_texture_2d t2;
+            input_texture_2d t3;
+            input_vec4 p0;
+            input_vec4 p1;
+            input_vec4 p2;
+            input_vec4 p3;
+            input_vec4 p4;
+            input_vec4 p5;
+            input_vec4 p6;
+            input_vec4 p7;
+            input_vec4 p8;
+            input_vec4 p9;
+            input_vec4 p10;
+            input_vec4 p11;
+            input_vec4 p12;
+            input_vec4 p13;
+            input_vec4 p14;
+            input_vec4 p15;
+            input_vec4 p16;
+            input_vec4 p17;
+            input_vec4 p18;
+            input_vec4 p19;
+            input_vec4 p20;
+            input_vec4 p21;
+            input_vec4 p22;
+            input_vec4 p23;
+            input_vec4 p24;
+            input_vec4 p25;
+            input_vec4 p26;
+            input_vec4 p27;
+            input_vec4 p28;
+            input_vec4 p29;
+            output_vec4 result;
+
+            void main()
+            {
+            	result = vec4(0.0);
+
+            	vec2 uv = system.getScreenUVCoord();
+            	vec2 sp = vec2(uv.x, 1.0 - uv.y) * p2.xy;
+            	vec2 c = vec2(dot(p0.xy, sp) + p0.z, dot(p1.xy, sp) + p1.z);
+            	vec3 cam = t0.sampleLod(uv, 0.0).rgb;
+            	float f = max(p3.y, 1.0);
+            	float w = clamp(min(min(c.x, 256.0 - c.x), min(c.y, 256.0 - c.y)) / f, 0.0, 1.0) * p3.x;
+            	vec3 col = cam;
+            	if (w > 0.0) {
+            		vec3 st = t1.sampleLod(vec2(c.x / 256.0, p3.w > 0.5 ? c.y / 256.0 : 1.0 - c.y / 256.0), 0.0).rgb;
+            		col = mix(cam, st, w);
+            		if (p3.z > 0.5) col = mix(col, vec3(1.0, 0.2, 0.2), 0.25 * (1.0 - step(0.02, w)));
+            	}
+            	result = vec4(col, 1.0);
+            	// flow mode (p4.z = 1): t1 = motion field (128 + 4 px), t2 = colour correction (128 + 255 r, times p4.w): pull each pixel from the
+            	// full-resolution camera along the field, add the correction. p5/p6 = inverse similarity rows (crop px -> screen px).
+            	if (p4.z > 0.5 && w > 0.0) {
+            		vec2 tuv = vec2(c.x / 256.0, 1.0 - c.y / 256.0);
+            		vec2 fl = (t1.sampleLod(tuv, 0.0).rg * 255.0 - 128.0) / 4.0;
+            		vec3 rs = (t2.sampleLod(tuv, 0.0).rgb * 255.0 - 128.0) / 255.0;
+            		// p8.x > 0: add the brow ramp (t3 = FGRamp, extra motion up the face under a raised brow; no second brow); the model's
+            		// darkening there was made for the old motion, so it fades out over p8.y px of extra motion
+            		float rfade = 1.0;
+            		vec4 rmp = t3.sampleLod(tuv, 0.0);
+            		if (p8.x > 0.5) { float dl = rmp.r * 25.5; fl.y += dl; rfade = 1.0 - clamp(dl / max(p8.y, 0.1), 0.0, 1.0); }
+            		// p8.z > 0: in the brow zone (rmp.g, above the eyelids) the colour correction is scaled by p8.w (v3.2: its lid shading
+            		// drew dark strokes like a second brow); eyes and mouth keep the full correction (wink lash line, inside of the mouth)
+            		float zgain = p8.z > 0.5 ? mix(1.0, p8.w, rmp.g) : 1.0;
+            		vec2 cs = c + fl;
+            		// p7.x > 0: no copied bands (v3.1, double brows): a pixel never takes its colour from higher up the face than a pixel
+            		// above it (within p7.x crop px) already does; where the field folds back, the fold becomes a stretch
+            		if (p7.x > 0.5) {
+            			for (int k = 1; k <= 12; k++) {
+            				float yk = c.y - float(k) * p7.x / 12.0;
+            				vec2 fk = (t1.sampleLod(vec2(c.x / 256.0, 1.0 - yk / 256.0), 0.0).rg * 255.0 - 128.0) / 4.0;
+            				if (yk + fk.y > cs.y) cs = vec2(c.x + fk.x, yk + fk.y);
+            			}
+            		}
+            		vec2 sp2 = vec2(dot(p5.xy, cs) + p5.z, dot(p6.xy, cs) + p6.z) / p2.xy;
+            		vec3 warped = t0.sampleLod(vec2(sp2.x, 1.0 - sp2.y), 0.0).rgb;
+            		vec3 rg = rs * abs(p4.w) * zgain;
+            		// colour mode p7.y: 0 = all of the correction; 1 = only the darkening part (also when p4.w < 0, v3); 2 = darkening, plus
+            		// brightening only up to the brightest nearby picture (+-p7.z crop px up / down the face, same field) and only in the
+            		// strip a moving brow leaves behind: it paints over a left-behind brow (dark -> skin) but makes no light halos (v3.1)
+            		if (p4.w < 0.0 || p7.y > 0.5) {
+            			vec3 up = vec3(0.0);
+            			if (p7.y > 1.5) {
+            				vec3 ref = vec3(0.0);
+            				for (int k = -3; k <= 3; k++) {
+            					if (k == 0) continue;
+            					vec2 q = vec2(c.x, c.y + float(k) * p7.z / 3.0);
+            					vec2 fq = (t1.sampleLod(vec2(q.x / 256.0, 1.0 - q.y / 256.0), 0.0).rg * 255.0 - 128.0) / 4.0;
+            					vec2 cq = q + fq;
+            					vec2 sq = vec2(dot(p5.xy, cq) + p5.z, dot(p6.xy, cq) + p6.z) / p2.xy;
+            					ref = max(ref, t0.sampleLod(vec2(sq.x, 1.0 - sq.y), 0.0).rgb);
+            				}
+            				// only where this pixel moves much less than the face p7.w px above it (brow going up) or below it (going down):
+            				// the strip a moving brow leaves behind, never the moved brow itself (no bleached brows)
+            				float fu = (t1.sampleLod(vec2(c.x / 256.0, 1.0 - (c.y - p7.w) / 256.0), 0.0).g * 255.0 - 128.0) / 4.0;
+            				float fd = (t1.sampleLod(vec2(c.x / 256.0, 1.0 - (c.y + p7.w) / 256.0), 0.0).g * 255.0 - 128.0) / 4.0;
+            				float gu = fu > 3.0 ? clamp((0.5 - fl.y / fu) / 0.25, 0.0, 1.0) : 0.0;	   // moves < half of what is above
+            				float gd = fd < -3.0 ? clamp((0.5 - fl.y / fd) / 0.25, 0.0, 1.0) : 0.0;	  // or of what is below
+            				float gate = max(gu, gd);
+            				up = min(max(rg, vec3(0.0)), max(ref - warped, vec3(0.0))) * gate;
+            			}
+            			rg = min(rg, vec3(0.0)) + up;
+            		}
+            		rg = min(rg, vec3(0.0)) * rfade + max(rg, vec3(0.0));
+            		result = vec4(mix(cam, clamp(warped + rg, 0.0, 1.0), w), 1.0);
+            	}
+            	// overlay mode (additive blend on the material): only the dot picture, for the rig intro
+            	if (p4.x > 0.5) {
+            		vec3 d = vec3(0.0);
+            		if (c.x > 0.0 && c.y > 0.0 && c.x < 256.0 && c.y < 256.0) d = t1.sampleLod(vec2(c.x / 256.0, 1.0 - c.y / 256.0), 0.0).rgb;
+            		result = vec4(d * p4.y, 1.0);
+            	}
+
+            	if (p29.w > 1.0e8) {
+            		result += p0 + p1 + p2 + p3 + p4 + p5 + p6 + p7 + p8 + p9 + p10 + p11 + p12 + p13 + p14 + p15 + p16 + p17 + p18 + p19 + p20 + p21 + p22 + p23 + p24 + p25 + p26 + p27 + p28 + t0.sampleLod(vec2(0.5), 0.0) + t1.sampleLod(vec2(0.5), 0.0) + t2.sampleLod(vec2(0.5), 0.0) + t3.sampleLod(vec2(0.5), 0.0);
+            	}
+            }
+        CustomCodeNodeAsset:
+          ClassType1: REFUID
+          String: ""
+        Description:
+          ClassType1: TEXT
+          String: ""
+        Examples:
+          ItemIndex: 0
+          ItemList: "Custom : Input/Output/Global Types : Extra Functions : Procedural Execution : Lighting Loop : System Built-In Values/Functions"
+        ID:
+          Variable: 35
+        Locked:
+          Variable: false
+        Stage:
+          ItemIndex: 1
+          ItemList: "Vertex : Pixel"
+        Title:
+          ClassType1: STRING
+          String: FGPaste
+        UseExternalFile:
+          Variable: false
+        t0:
+          ClassType2: TEXTURE_OBJECT_2D
+          Connection0:
+            NodeLevelID: 1
+            PortID: Texture
+        t1:
+          ClassType2: TEXTURE_OBJECT_2D
+          Connection0:
+            NodeLevelID: 2
+            PortID: Texture
+        t2:
+          ClassType2: TEXTURE_OBJECT_2D
+          Connection0:
+            NodeLevelID: 3
+            PortID: Texture
+        t3:
+          ClassType2: TEXTURE_OBJECT_2D
+          Connection0:
+            NodeLevelID: 4
+            PortID: Texture
+        p0:
+          Connection0:
+            NodeLevelID: 5
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p1:
+          Connection0:
+            NodeLevelID: 6
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p2:
+          Connection0:
+            NodeLevelID: 7
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p3:
+          Connection0:
+            NodeLevelID: 8
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p4:
+          Connection0:
+            NodeLevelID: 9
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p5:
+          Connection0:
+            NodeLevelID: 10
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p6:
+          Connection0:
+            NodeLevelID: 11
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p7:
+          Connection0:
+            NodeLevelID: 12
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p8:
+          Connection0:
+            NodeLevelID: 13
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p9:
+          Connection0:
+            NodeLevelID: 14
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p10:
+          Connection0:
+            NodeLevelID: 15
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p11:
+          Connection0:
+            NodeLevelID: 16
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p12:
+          Connection0:
+            NodeLevelID: 17
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p13:
+          Connection0:
+            NodeLevelID: 18
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p14:
+          Connection0:
+            NodeLevelID: 19
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p15:
+          Connection0:
+            NodeLevelID: 20
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p16:
+          Connection0:
+            NodeLevelID: 21
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p17:
+          Connection0:
+            NodeLevelID: 22
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p18:
+          Connection0:
+            NodeLevelID: 23
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p19:
+          Connection0:
+            NodeLevelID: 24
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p20:
+          Connection0:
+            NodeLevelID: 25
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p21:
+          Connection0:
+            NodeLevelID: 26
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p22:
+          Connection0:
+            NodeLevelID: 27
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p23:
+          Connection0:
+            NodeLevelID: 28
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p24:
+          Connection0:
+            NodeLevelID: 29
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p25:
+          Connection0:
+            NodeLevelID: 30
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p26:
+          Connection0:
+            NodeLevelID: 31
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p27:
+          Connection0:
+            NodeLevelID: 32
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p28:
+          Connection0:
+            NodeLevelID: 33
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        p29:
+          Connection0:
+            NodeLevelID: 34
+            PortID: Output
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        result:
+          IOType: 1
+          Variable: [0.0, 0.0, 0.0, 0.0]
+        ngs_Height:
+          Variable: 600
+        ngs_Version:
+          String: 0.1.0
+      PositionX: -150
+      PositionY: 60
+      TemplateID: node_util_custom
+      TemplateVersionMinor: 2
+      Title1: FGPaste
+    Node35:
+      CommentSizeX: 0
+      CommentSizeY: 0
+      DependencyIndex: 35
+      LevelID: 36
+      NodeCount: 0
+      NodeType: 1
+      Ports:
+        Depth:
+          Variable: 1.0
+        DepthMode:
+          ItemIndex: 0
+          ItemList: "Non-Linear - Normalized [0 to 1] : Linear - Normalized [-1 to 1] : View Space - Non-Normalized [-near to -far]"
+        FinalColor:
+          ClassType1: COLOR
+          Connection0:
+            NodeLevelID: 35
+            PortID: result
+          Variable: [1.0, 1.0, 1.0, 1.0]
+        Negative:
+          Variable: false
+        Targets:
+          ItemIndex: 0
+          ItemList: "1 : 2 : 3 : 4"
+        Type:
+          ItemIndex: 0
+          ItemList: "3D : Post Effect : Hair : Gaussian Splatting"
+        WorldPosition:
+          Variable: [0.0, 0.0, 0.0]
+        WriteDepth:
+          Variable: false
+      PositionX: 300
+      PositionY: 90
+      TemplateID: nodes_main_graph
+      Title1: Shader
+      Title2: 3D
+  IsSubGraph0: true
+  IsSubGraph1: true
+  IsSubGraph2: true
+  IsSubGraph3: true
+  IsSubGraph4: true
+  IsSubGraph5: true
+  IsSubGraph6: true
+  IsSubGraph7: true
+  IsSubGraph8: true
+  IsSubGraph9: true
+  IsSubGraph10: true
+  IsSubGraph11: true
+  IsSubGraph12: true
+  IsSubGraph13: true
+  IsSubGraph14: true
+  IsSubGraph15: true
+  IsSubGraph16: true
+  IsSubGraph17: true
+  IsSubGraph18: true
+  IsSubGraph19: true
+  IsSubGraph20: true
+  IsSubGraph21: true
+  IsSubGraph22: true
+  IsSubGraph23: true
+  IsSubGraph24: true
+  IsSubGraph25: true
+  IsSubGraph26: true
+  IsSubGraph27: true
+  IsSubGraph28: true
+  IsSubGraph29: true
+  IsSubGraph30: true
+  IsSubGraph31: true
+  IsSubGraph32: true
+  IsSubGraph33: true
+  IsSubGraph34: true
+  IsSubGraph35: true
+  LevelID: 0
+  NodeType: 3
+  PositionX: 0
+  PositionY: 0
+  TemplateID: nodes_main_subgraph
+  Title1: ""
+SystemID: dev.snap.shaders
