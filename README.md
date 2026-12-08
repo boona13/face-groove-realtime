@@ -5,6 +5,8 @@
 Your own face does music-timed expressions (brow wave + wink, strong wink, open mouth, goofy face) live on the phone camera,
 inside a Snapchat Lens.
 
+**Try it on Snapchat: [Face Groove](https://www.snapchat.com/unlock/?type=SNAPCODE&uuid=0b1509d1e35f41f4b9c9de864affafa2&metadata=01)**
+
 Inspired by [@thesystms](https://x.com/thesystms/status/2129994680498790745) and their
 [ComfyUI-SYSTMS-Pose](https://github.com/systms-ai/ComfyUI-SYSTMS-Pose) pipeline. Their version renders offline with a
 video diffusion model. This repo is how I got the same effect to run in real time, in AR, in a Lens.
@@ -115,7 +117,7 @@ shows the crop or the dot pictures.
 
 ## Not included
 
-The trained weights and the finished Lens Studio project. The lens is live on Snapchat as **Face Groove**.
+The trained weights and the finished Lens Studio project. The lens is live on Snapchat: [Face Groove](https://www.snapchat.com/unlock/?type=SNAPCODE&uuid=0b1509d1e35f41f4b9c9de864affafa2&metadata=01).
 
 ## Credits
 
